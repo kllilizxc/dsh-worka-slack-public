@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "version": "0.1.0",
+  "name": "Slack（通用标准版 Socket Mode）",
+  "scenarios": "演示线程收件、频道过滤与分流",
+  "icon": {
+    "type": "emoji",
+    "value": "💬"
+  },
+  "files": [
+    "compact.tsx",
+    "model.ts",
+    "view.tsx",
+    "actions.ts",
+    "manifest.ts",
+    "expanded.tsx",
+    "live.tsx"
+  ]
+}

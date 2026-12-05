@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "dsh-worka-slack-public",
+  "title": "Slack（通用标准版 Socket Mode）",
+  "compatibility": {
+    "worka": ">=0.3.48 <0.4.0"
+  },
+  "backend": {
+    "packageName": "dsh-worka-slack-public",
+    "build": true
+  },
+  "capabilities": [
+    "slack-public"
+  ],
+  "files": [
+    "template/compact.tsx",
+    "template/model.ts",
+    "template/view.tsx",
+    "template/actions.ts",
+    "template/manifest.ts",
+    "template/expanded.tsx",
+    "template/worka-note.json",
+    "template/live.tsx"
+  ],
+  "icon": {
+    "type": "emoji",
+    "value": "💬"
+  }
+}

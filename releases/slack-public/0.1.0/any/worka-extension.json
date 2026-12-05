@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageName": "dsh-worka-slack-public",
+  "version": "0.1.0",
+  "entry": "dist/index.js",
+  "capabilities": [
+    "slack-public"
+  ],
+  "files": {
+    ".gitattributes": "d6504560a89539dfc9e0a7d9d0b37e48d526efd4b5d52f12d836704ba5545256",
+    ".gitignore": "e2656d20332bae416461a0f897fa0b2b0873361be96acc464fcb184feaa7c2df",
+    "README.md": "7409c9d710f2e9f22b92b304445a767e0d0774f827d9694b16c5704762b7b26f",
+    "cordis.patch.yml": "b6f15eb607c3b50a4973f02c5e88ad692f9b21e8ec036c83c4a56b5ef64daec9",
+    "dist/index.js": "0f63a3271c4369de32ce90434d355cdffc0e4c4ae4d74e3d21f165de4df0dbf7",
+    "package.json": "874ddbdb3da7100ba8408d9becf856a364f834bd352c824d7d84e06c22a6d6e8"
+  },
+  "dataVersion": 1,
+  "integrity": "sha256-d471659b60657ee0b8c00989d0c24aa401957dc448307bdf007a315b65e6f1db"
+}
