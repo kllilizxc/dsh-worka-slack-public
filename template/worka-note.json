@@ -1,6 +1,12 @@
 {
-  "schemaVersion": 2,
   "version": "0.1.0",
+  "providers": {
+    "dsh-worka-slack-public": {
+      "range": "^0.1.0",
+      "source": "https://github.com/kllilizxc/dsh-worka-slack-public/tree/7b86d6c68d87ce256ac769eb475d060150fa5f58/releases/slack-public/0.1.0/any"
+    }
+  },
+  "schemaVersion": 2,
   "name": "Slack（通用标准版 Socket Mode）",
   "scenarios": "演示线程收件、频道过滤与分流",
   "icon": {
@@ -8,12 +14,36 @@
     "value": "💬"
   },
   "files": [
-    "compact.tsx",
-    "model.ts",
-    "view.tsx",
     "actions.ts",
-    "manifest.ts",
+    "compact.tsx",
     "expanded.tsx",
-    "live.tsx"
+    "live.tsx",
+    "manifest.ts",
+    "model.ts",
+    "package.json",
+    "view.tsx",
+    ".gitattributes",
+    "worka-prebuilt/contract/references/types/model.d.ts",
+    "worka-prebuilt/contract/references/types/expanded.d.ts",
+    "worka-prebuilt/contract/references/types/live.d.ts",
+    "worka-prebuilt/contract/references/types/view.d.ts",
+    "worka-prebuilt/contract/references/types/manifest.d.ts",
+    "worka-prebuilt/contract/references/types/compact.d.ts",
+    "worka-prebuilt/contract/references/types/actions.d.ts",
+    "worka-prebuilt/contract/references/api.d.ts",
+    "worka-prebuilt/contract/manifest.json",
+    "worka-prebuilt/zod-config.mjs",
+    "worka-prebuilt/index.html",
+    "worka-prebuilt/entry-bundle.js",
+    "worka-prebuilt/view-runtime-57ccjbv6.js",
+    "worka-prebuilt/view-runtime.mjs",
+    "worka-prebuilt/entry-ybyz4kqz.js",
+    "worka-prebuilt/entry-bundle.tailwind.css",
+    "worka-prebuilt/expanded-7dzy49r7.js",
+    "worka-prebuilt/compact-tdvnkbwr.js",
+    "worka-prebuilt/view-ssrvx3zb.js",
+    "worka-prebuilt/actions.mjs",
+    "worka-prebuilt/.gitignore",
+    "worka-prebuilt/manifest.json"
   ]
 }

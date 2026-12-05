@@ -1,0 +1,1 @@
+import{NoteSurface as a,NoteHeader as u,QueryState as f,useNote as n}from"@realiz3r/worka-react";import{jsx as e,jsxs as c}from"react/jsx-runtime";function p(){let{useQuery:t}=n();return e(a,{header:e(u,{name:"Slack 收件箱"}),children:e(f,{query:t("inbox",{}),children:(r)=>c("p",{children:["演示 · ",r.threads.filter((o)=>!o.read).length," 个未读线程"]})})})}export{p as default};
